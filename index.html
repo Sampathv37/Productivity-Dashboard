@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Productivity Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Productivity Dashboard</h2>
+
+    <!-- Task Input -->
+    <div class="task-input">
+        <input type="text" id="taskInput" placeholder="Enter a task">
+        <button onclick="addTask()">Add Task</button>
+    </div>
+
+    <!-- Filters -->
+    <div class="filters">
+        <button onclick="filterTasks('all')">All</button>
+        <button onclick="filterTasks('completed')">Completed</button>
+        <button onclick="filterTasks('pending')">Pending</button>
+    </div>
+
+    <!-- Task List -->
+    <ul id="taskList"></ul>
+
+    <!-- Progress -->
+    <h3>Progress: <span id="progress">0%</span></h3>
+    <div class="progress-bar">
+        <div class="progress-fill" id="progressFill"></div>
+    </div>
+
+    <hr>
+
+    <!-- Timer -->
+    <h3>Pomodoro Timer</h3>
+
+    <input type="number" id="minutesInput" placeholder="Minutes" min="0">
+    <input type="number" id="secondsInput" placeholder="Seconds" min="0" max="59">
+
+    <h1 id="timer">00:00</h1>
+
+    <button onclick="startTimer()">Start</button>
+    <button onclick="pauseTimer()">Pause</button>
+    <button onclick="resetTimer()">Reset</button>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
